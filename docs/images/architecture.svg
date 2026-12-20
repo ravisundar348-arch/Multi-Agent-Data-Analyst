@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510" role="img" aria-labelledby="heading description">
+<title id="heading">From a question to a report</title>
+<desc id="description">The React client calls FastAPI. LangGraph runs five stages. OpenRouter proposals are optional. SQL execution and row checks use the same database snapshot.</desc>
+<rect width="1120" height="510" rx="20" fill="#f3f7f5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="46" fill="#102e30" text-anchor="start" font-size="27" font-weight="700">From a question to a report</text>
+<rect x="32" y="76" width="210" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="137" y="112" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">React</text>
+<text x="137" y="141" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Ask a question</text>
+<path d="M243 121 L281 121" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(281 121) rotate(0)" fill="#087568"/>
+<rect x="282" y="76" width="210" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="387" y="112" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">FastAPI</text>
+<text x="387" y="141" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Check the session</text>
+<path d="M493 121 L531 121" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(531 121) rotate(0)" fill="#087568"/>
+<rect x="532" y="76" width="556" height="90" rx="13" fill="#102e30" stroke="#102e30" stroke-width="1.5"/>
+<text x="810" y="112" fill="#cbffad" text-anchor="middle" font-size="21" font-weight="700">LangGraph</text>
+<text x="810" y="141" fill="white" text-anchor="middle" font-size="17" font-weight="400">Run one plan, or two plans for a comparison</text>
+<path d="M810 166 V197 H124 V221" stroke="#087568" stroke-width="2.5" fill="none"/>
+<path d="M124 219 L124 234" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(124 234) rotate(90)" fill="#087568"/>
+<rect x="32" y="235" width="184" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="124" y="271" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">Planner</text>
+<text x="124" y="300" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Resolve intent</text>
+<path d="M217 280 L249 280" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(249 280) rotate(0)" fill="#087568"/>
+<rect x="250" y="235" width="184" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="342" y="271" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">SQL agent</text>
+<text x="342" y="300" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Run template</text>
+<path d="M435 280 L467 280" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(467 280) rotate(0)" fill="#087568"/>
+<rect x="468" y="235" width="184" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="560" y="271" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">Analyst</text>
+<text x="560" y="300" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Format groups</text>
+<path d="M653 280 L685 280" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(685 280) rotate(0)" fill="#087568"/>
+<rect x="686" y="235" width="184" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="778" y="271" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">Critic</text>
+<text x="778" y="300" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Check records</text>
+<path d="M871 280 L903 280" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(903 280) rotate(0)" fill="#087568"/>
+<rect x="904" y="235" width="184" height="90" rx="13" fill="#d9f3e6" stroke="#82bfa9" stroke-width="1.5"/>
+<text x="996" y="271" fill="#087568" text-anchor="middle" font-size="21" font-weight="700">Reporter</text>
+<text x="996" y="300" fill="#102e30" text-anchor="middle" font-size="17" font-weight="400">Return evidence</text>
+<rect x="32" y="389" width="402" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="233" y="425" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">OpenRouter · optional</text>
+<text x="233" y="454" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Suggest a plan or formula</text>
+<path d="M124 388 L124 326" fill="none" stroke="#436360" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(124 326) rotate(-90)" fill="#436360"/>
+<path d="M342 388 L342 326" fill="none" stroke="#436360" stroke-width="2.5" stroke-dasharray="6 4"/>
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(342 326) rotate(-90)" fill="#436360"/>
+<rect x="498" y="389" width="590" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="793" y="425" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">SQLite or PostgreSQL</text>
+<text x="793" y="454" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Read-only transaction shared by both checks</text>
+<path d="M778 388 L778 326" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(778 326) rotate(-90)" fill="#087568"/>
+<path d="M556 389 V356 H457 V312 H443" stroke="#087568" stroke-width="2.5" fill="none"/>
+<path d="M444 312 L435 312" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(435 312) rotate(180)" fill="#087568"/>
+</g>
+</svg>

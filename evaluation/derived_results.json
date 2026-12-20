@@ -1,0 +1,56 @@
+[
+  {
+    "question": "Delivery rate",
+    "actual": 97.02,
+    "reference": 97.02034372140264,
+    "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d"
+  },
+  {
+    "question": "Cancellation rate",
+    "actual": 0.63,
+    "reference": 0.6285133898492574,
+    "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d"
+  },
+  {
+    "question": "Average item price",
+    "actual": 119.98,
+    "reference": 119.98056308247955,
+    "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d"
+  },
+  {
+    "question": "Delivery rate in 2017",
+    "actual": 96.29,
+    "reference": 96.2905478814217,
+    "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d"
+  },
+  {
+    "question": "Cancellation rate in 2017",
+    "actual": 0.59,
+    "reference": 0.5875701203964435,
+    "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d"
+  },
+  {
+    "question": "Average item price in 2017",
+    "actual": 120.33,
+    "reference": 120.32653987408185,
+    "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d"
+  },
+  {
+    "question": "Delivery rate in 2018",
+    "actual": 97.73,
+    "reference": 97.72638906889337,
+    "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d"
+  },
+  {
+    "question": "Cancellation rate in 2018",
+    "actual": 0.62,
+    "reference": 0.6183925496658088,
+    "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d"
+  },
+  {
+    "question": "Average item price in 2018",
+    "actual": 119.66,
+    "reference": 119.65594323983821,
+    "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d"
+  }
+]

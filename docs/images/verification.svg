@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="524" viewBox="0 0 1120 524" role="img" aria-labelledby="heading description">
+<title id="heading">How Lume verifies a query</title>
+<desc id="description">A local SQL template must pass validation. The critic checks the aggregate against individual rows. On a mismatch, a single retry retains the first failure and the figures are withheld.</desc>
+<rect width="1120" height="524" rx="20" fill="#f3f7f5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="46" fill="#102e30" text-anchor="start" font-size="27" font-weight="700">How Lume verifies a query</text>
+<rect x="32" y="78" width="300" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="182" y="114" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">Compile the plan</text>
+<text x="182" y="143" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Bind dates and filters</text>
+<path d="M333 123 L409 123" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(409 123) rotate(0)" fill="#087568"/>
+<rect x="410" y="78" width="300" height="90" rx="13" fill="#102e30" stroke="#102e30" stroke-width="1.5"/>
+<text x="560" y="114" fill="#cbffad" text-anchor="middle" font-size="21" font-weight="700">Validate the SQL</text>
+<text x="560" y="143" fill="white" text-anchor="middle" font-size="17" font-weight="400">Require the exact template</text>
+<path d="M711 123 L787 123" fill="none" stroke="#9b442c" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(787 123) rotate(0)" fill="#9b442c"/>
+<text x="749" y="110" fill="#9b442c" text-anchor="middle" font-size="16" font-weight="700">Fail</text>
+<rect x="788" y="78" width="300" height="90" rx="13" fill="#fff0e9" stroke="#edbaa6" stroke-width="1.5"/>
+<text x="938" y="114" fill="#9b442c" text-anchor="middle" font-size="21" font-weight="700">Stop</text>
+<text x="938" y="143" fill="#63382e" text-anchor="middle" font-size="17" font-weight="400">Skip query execution</text>
+<path d="M560 169 L560 237" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(560 237) rotate(90)" fill="#087568"/>
+<text x="579" y="208" fill="#087568" text-anchor="start" font-size="16" font-weight="700">Pass</text>
+<rect x="410" y="238" width="300" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="560" y="274" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">Run the query</text>
+<text x="560" y="303" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Aggregate and round values</text>
+<path d="M409 283 L333 283" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(333 283) rotate(180)" fill="#087568"/>
+<rect x="32" y="238" width="300" height="90" rx="13" fill="white" stroke="#b8d0ca" stroke-width="1.5"/>
+<text x="182" y="274" fill="#102e30" text-anchor="middle" font-size="21" font-weight="700">Recompute in Python</text>
+<text x="182" y="303" fill="#436360" text-anchor="middle" font-size="17" font-weight="400">Use the same snapshot</text>
+<path d="M182 329 L182 399" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(182 399) rotate(90)" fill="#087568"/>
+<rect x="32" y="400" width="300" height="90" rx="13" fill="#102e30" stroke="#102e30" stroke-width="1.5"/>
+<text x="182" y="436" fill="#cbffad" text-anchor="middle" font-size="21" font-weight="700">Compare results</text>
+<text x="182" y="465" fill="white" text-anchor="middle" font-size="17" font-weight="400">Labels, counts and values</text>
+<path d="M333 445 L409 445" fill="none" stroke="#087568" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(409 445) rotate(0)" fill="#087568"/>
+<text x="371" y="431" fill="#087568" text-anchor="middle" font-size="16" font-weight="700">Match</text>
+<rect x="410" y="400" width="300" height="90" rx="13" fill="#d9f3e6" stroke="#82bfa9" stroke-width="1.5"/>
+<text x="560" y="436" fill="#087568" text-anchor="middle" font-size="21" font-weight="700">Report</text>
+<text x="560" y="465" fill="#102e30" text-anchor="middle" font-size="17" font-weight="400">Include coverage warnings</text>
+<path d="M285 399 V365 H938 V329" fill="none" stroke="#9b442c" stroke-width="2.5"/>
+<path d="M938 353 L938 329" fill="none" stroke="#9b442c" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(938 329) rotate(-90)" fill="#9b442c"/>
+<text x="600" y="354" fill="#9b442c" text-anchor="middle" font-size="17" font-weight="700">Mismatch</text>
+<rect x="788" y="238" width="300" height="90" rx="13" fill="#fff0e9" stroke="#edbaa6" stroke-width="1.5"/>
+<text x="938" y="274" fill="#9b442c" text-anchor="middle" font-size="21" font-weight="700">Retry once</text>
+<text x="938" y="303" fill="#63382e" text-anchor="middle" font-size="17" font-weight="400">Repeat the query and check</text>
+<path d="M1048 329 L1048 399" fill="none" stroke="#9b442c" stroke-width="2.5" />
+<path d="M0 0 L-10 -6 L-10 6Z" transform="translate(1048 399) rotate(90)" fill="#9b442c"/>
+<rect x="788" y="400" width="300" height="90" rx="13" fill="#fff0e9" stroke="#edbaa6" stroke-width="1.5"/>
+<text x="938" y="436" fill="#9b442c" text-anchor="middle" font-size="21" font-weight="700">Withhold figures</text>
+<text x="938" y="465" fill="#63382e" text-anchor="middle" font-size="17" font-weight="400">Keep the first failed check</text>
+</g>
+</svg>

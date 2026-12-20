@@ -1,0 +1,90 @@
+{
+  "revenue": [
+    "v_items",
+    "cents",
+    "sum",
+    "BRL",
+    true,
+    "Delivered product prices, excluding freight"
+  ],
+  "freight": [
+    "v_items",
+    "freight",
+    "sum",
+    "BRL",
+    true,
+    "Freight on delivered items"
+  ],
+  "payments": [
+    "v_orders",
+    "paid",
+    "sum",
+    "BRL",
+    false,
+    "All recorded payments, aggregated per order"
+  ],
+  "orders": [
+    "v_orders",
+    "oid",
+    "count",
+    "orders",
+    false,
+    "Orders across all statuses"
+  ],
+  "delivered": [
+    "v_orders",
+    "oid",
+    "count",
+    "orders",
+    true,
+    "Delivered orders only"
+  ],
+  "customers": [
+    "v_orders",
+    "person",
+    "count",
+    "people",
+    false,
+    "Distinct customer_unique_id across all statuses"
+  ],
+  "delivery": [
+    "v_orders",
+    "days",
+    "avg",
+    "days",
+    true,
+    "Mean purchase-to-delivery time on delivered orders"
+  ],
+  "reviews": [
+    "v_orders",
+    "score",
+    "avg",
+    "stars",
+    false,
+    "Average of per-order review means"
+  ],
+  "deliveryrate": [
+    "v_orders",
+    "status",
+    "rate",
+    "%",
+    false,
+    "Delivered orders as a percentage of all orders."
+  ],
+  "cancelrate": [
+    "v_orders",
+    "status",
+    "rate",
+    "%",
+    false,
+    "Canceled orders as a percentage of all orders."
+  ],
+  "itemprice": [
+    "v_items",
+    "cents",
+    "avg",
+    "BRL",
+    true,
+    "Average delivered item price excluding freight."
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "passed": 25,
+  "cases": [
+    {
+      "question": "revenue",
+      "expected": "31299.26",
+      "actual": "31299.26",
+      "passed": true
+    },
+    {
+      "question": "revenue in 2017",
+      "expected": "14923.15",
+      "actual": "14923.15",
+      "passed": true
+    },
+    {
+      "question": "sales in 2018",
+      "expected": "16376.11",
+      "actual": "16376.11",
+      "passed": true
+    },
+    {
+      "question": "orders",
+      "expected": "144",
+      "actual": "144.0",
+      "passed": true
+    },
+    {
+      "question": "how many delivered orders?",
+      "expected": "130",
+      "actual": "130.0",
+      "passed": true
+    },
+    {
+      "question": "unique customers",
+      "expected": "103",
+      "actual": "103.0",
+      "passed": true
+    },
+    {
+      "question": "payments",
+      "expected": "38468.64",
+      "actual": "38468.64",
+      "passed": true
+    },
+    {
+      "question": "average delivery days",
+      "expected": "7.5",
+      "actual": "7.5",
+      "passed": true
+    },
+    {
+      "question": "reviews",
+      "expected": "3.22",
+      "actual": "3.22",
+      "passed": true
+    },
+    {
+      "question": "freight",
+      "expected": "3163.1",
+      "actual": "3163.1",
+      "passed": true
+    },
+    {
+      "question": "top 3 categories by revenue",
+      "expected": "6552.31",
+      "actual": "6552.31",
+      "passed": true
+    },
+    {
+      "question": "orders by status",
+      "expected": "130",
+      "actual": "130.0",
+      "passed": true
+    },
+    {
+      "question": "monthly sales",
+      "expected": "431.51",
+      "actual": "431.51",
+      "passed": true
+    },
+    {
+      "question": "orders by year",
+      "expected": "72",
+      "actual": "72.0",
+      "passed": true
+    },
+    {
+      "question": "customers in 2018",
+      "expected": "72",
+      "actual": "72.0",
+      "passed": true
+    },
+    {
+      "question": "orders by state",
+      "expected": "29",
+      "actual": "29.0",
+      "passed": true
+    },
+    {
+      "question": "payments in 2017",
+      "expected": "17677.2",
+      "actual": "17677.2",
+      "passed": true
+    },
+    {
+      "question": "profit",
+      "expected": "REFUSED",
+      "actual": "REFUSED",
+      "passed": true
+    },
+    {
+      "question": "forecast revenue",
+      "expected": "REFUSED",
+      "actual": "REFUSED",
+      "passed": true
+    },
+    {
+      "question": "revenue and payments",
+      "expected": "CLARIFICATION_NEEDED",
+      "actual": "CLARIFICATION_NEEDED",
+      "passed": true
+    },
+    {
+      "question": "orders by category",
+      "expected": "CLARIFICATION_NEEDED",
+      "actual": "CLARIFICATION_NEEDED",
+      "passed": true
+    },
+    {
+      "question": "sales in 2024",
+      "expected": "CLARIFICATION_NEEDED",
+      "actual": "CLARIFICATION_NEEDED",
+      "passed": true
+    },
+    {
+      "question": "best products",
+      "expected": "CLARIFICATION_NEEDED",
+      "actual": "CLARIFICATION_NEEDED",
+      "passed": true
+    },
+    {
+      "question": "revenue by state in 2018",
+      "expected": "4025.09",
+      "actual": "4025.09",
+      "passed": true
+    },
+    {
+      "question": "how many orders in 2017?",
+      "expected": "72",
+      "actual": "72.0",
+      "passed": true
+    }
+  ]
+}

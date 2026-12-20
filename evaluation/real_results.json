@@ -1,0 +1,1296 @@
+{
+  "snapshot": "efad83bcd8809d5fa5008136143fc934a451ac04990b817dec921215125c2c0d",
+  "audit": {
+    "orders": 99441,
+    "items": 112650,
+    "unique_customers": 96096,
+    "delivered_orders": 96478,
+    "payments_rows": 103886,
+    "review_rows": 99224,
+    "orders_missing_payments": 1,
+    "orders_missing_reviews": 768,
+    "delivered_missing_delivery_date": 8,
+    "items_unknown_category": 1603,
+    "first_purchase": "2016-09-04T21:15:19",
+    "last_purchase": "2018-10-17T17:30:18",
+    "source_file_hashes": {
+      "olist_customers_dataset.csv": "983a422239e1712ded753b3bf9ecf47dc73f144d306029dcfa99e70a226883d2",
+      "olist_geolocation_dataset.csv": "b514f6fc991b9566aeba02aa5d67e2c3630f034b60a0e05aa0d082a3b66d88d6",
+      "olist_order_items_dataset.csv": "0bc4d068c4fe38cbb01bd90e8746e3c613fe7b4baef75fab7b0e329701c3e279",
+      "olist_order_payments_dataset.csv": "4f713964f2815dbbaa40b9488268c55aac3627bfce5aa96cf58d1f3616de3cc0",
+      "olist_order_reviews_dataset.csv": "012b61c7593e34f51fa614efdf802b9c7056ce6aae5307ddb93236e7cfc797d7",
+      "olist_orders_dataset.csv": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+      "olist_products_dataset.csv": "3e6569628a17fbc75fd206ee357b59e20364b9afa90f5b6cd5b4d624c58aa9cc",
+      "olist_sellers_dataset.csv": "1f643d2b950373b85735e7794b20986f528d7a000432e7c6f9bcbb44d0846a0e",
+      "product_category_name_translation.csv": "a81f0d1f27b27e7293f761bc79e3ce8f348ee39c4b3ed3e49bde38f478586278"
+    }
+  },
+  "passed": 50,
+  "cases": [
+    {
+      "question": "revenue",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 1713,
+      "expected": {
+        "Total": 13221498.11
+      },
+      "actual": {
+        "Total": 13221498.11
+      }
+    },
+    {
+      "question": "revenue in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 1711,
+      "expected": {
+        "Total": 5962902.01
+      },
+      "actual": {
+        "Total": 5962902.01
+      }
+    },
+    {
+      "question": "revenue in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 2865,
+      "expected": {
+        "Total": 7218125.12
+      },
+      "actual": {
+        "Total": 7218125.12
+      }
+    },
+    {
+      "question": "revenue by state in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 27,
+      "ms": 3760,
+      "expected": {
+        "AC": 5315.0,
+        "AL": 35462.83,
+        "AM": 11717.35,
+        "AP": 7427.66,
+        "BA": 265885.82,
+        "CE": 107628.71,
+        "DF": 164284.94,
+        "ES": 152031.09,
+        "GO": 148131.2,
+        "MA": 57461.28,
+        "MG": 840172.2,
+        "MS": 62752.35,
+        "MT": 76092.64,
+        "PA": 84941.34,
+        "PB": 62565.92,
+        "PE": 134193.9,
+        "PI": 49235.43,
+        "PR": 376623.19,
+        "RJ": 874934.14,
+        "RN": 46296.67,
+        "RO": 21563.19,
+        "RR": 5613.01,
+        "RS": 375581.14,
+        "SC": 281524.74,
+        "SE": 26409.84,
+        "SP": 2919328.17,
+        "TO": 24951.37
+      },
+      "actual": {
+        "SP": 2919328.17,
+        "RJ": 874934.14,
+        "MG": 840172.2,
+        "PR": 376623.19,
+        "RS": 375581.14,
+        "SC": 281524.74,
+        "BA": 265885.82,
+        "DF": 164284.94,
+        "ES": 152031.09,
+        "GO": 148131.2,
+        "PE": 134193.9,
+        "CE": 107628.71,
+        "PA": 84941.34,
+        "MT": 76092.64,
+        "MS": 62752.35,
+        "PB": 62565.92,
+        "MA": 57461.28,
+        "PI": 49235.43,
+        "RN": 46296.67,
+        "AL": 35462.83,
+        "SE": 26409.84,
+        "TO": 24951.37,
+        "RO": 21563.19,
+        "AM": 11717.35,
+        "AP": 7427.66,
+        "RR": 5613.01,
+        "AC": 5315.0
+      }
+    },
+    {
+      "question": "revenue by month in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 12,
+      "ms": 2205,
+      "expected": {
+        "2017-01": 111798.36,
+        "2017-02": 234223.4,
+        "2017-03": 359198.85,
+        "2017-04": 340669.68,
+        "2017-05": 489338.25,
+        "2017-06": 421923.37,
+        "2017-07": 481604.52,
+        "2017-08": 554699.7,
+        "2017-09": 607399.67,
+        "2017-10": 648247.65,
+        "2017-11": 987765.37,
+        "2017-12": 726033.1900000001
+      },
+      "actual": {
+        "2017-01": 111798.36,
+        "2017-02": 234223.4,
+        "2017-03": 359198.85,
+        "2017-04": 340669.68,
+        "2017-05": 489338.25,
+        "2017-06": 421923.37,
+        "2017-07": 481604.52,
+        "2017-08": 554699.7,
+        "2017-09": 607399.67,
+        "2017-10": 648247.65,
+        "2017-11": 987765.37,
+        "2017-12": 726033.19
+      }
+    },
+    {
+      "question": "freight",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 1410,
+      "expected": {
+        "Total": 2198275.64
+      },
+      "actual": {
+        "Total": 2198275.64
+      }
+    },
+    {
+      "question": "freight in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 979,
+      "expected": {
+        "Total": 958633.23
+      },
+      "actual": {
+        "Total": 958633.23
+      }
+    },
+    {
+      "question": "freight in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 1101,
+      "expected": {
+        "Total": 1233459.65
+      },
+      "actual": {
+        "Total": 1233459.65
+      }
+    },
+    {
+      "question": "freight by state in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 27,
+      "ms": 1151,
+      "expected": {
+        "AC": 1368.1,
+        "AL": 7760.53,
+        "AM": 3034.19,
+        "AP": 1503.61,
+        "BA": 55541.17,
+        "CE": 24572.6,
+        "DF": 28979.65,
+        "ES": 26860.21,
+        "GO": 28044.54,
+        "MA": 15953.960000000001,
+        "MG": 148721.12,
+        "MS": 11718.49,
+        "MT": 16221.48,
+        "PA": 19280.96,
+        "PB": 14589.51,
+        "PE": 31091.91,
+        "PI": 12275.82,
+        "PR": 66290.18,
+        "RJ": 158480.45,
+        "RN": 10112.24,
+        "RO": 5090.94,
+        "RR": 1350.91,
+        "RS": 71916.16,
+        "SC": 50957.51,
+        "SE": 6173.95,
+        "SP": 408668.97,
+        "TO": 6900.49
+      },
+      "actual": {
+        "SP": 408668.97,
+        "RJ": 158480.45,
+        "MG": 148721.12,
+        "RS": 71916.16,
+        "PR": 66290.18,
+        "BA": 55541.17,
+        "SC": 50957.51,
+        "PE": 31091.91,
+        "DF": 28979.65,
+        "GO": 28044.54,
+        "ES": 26860.21,
+        "CE": 24572.6,
+        "PA": 19280.96,
+        "MT": 16221.48,
+        "MA": 15953.96,
+        "PB": 14589.51,
+        "PI": 12275.82,
+        "MS": 11718.49,
+        "RN": 10112.24,
+        "AL": 7760.53,
+        "TO": 6900.49,
+        "SE": 6173.95,
+        "RO": 5090.94,
+        "AM": 3034.19,
+        "AP": 1503.61,
+        "AC": 1368.1,
+        "RR": 1350.91
+      }
+    },
+    {
+      "question": "freight by month in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 12,
+      "ms": 1037,
+      "expected": {
+        "2017-01": 15684.01,
+        "2017-02": 37015.92,
+        "2017-03": 55132.1,
+        "2017-04": 50142.72,
+        "2017-05": 77513.15,
+        "2017-06": 68127.0,
+        "2017-07": 84694.56,
+        "2017-08": 91132.66,
+        "2017-09": 93677.82,
+        "2017-10": 102869.36,
+        "2017-11": 165598.83,
+        "2017-12": 117045.1
+      },
+      "actual": {
+        "2017-01": 15684.01,
+        "2017-02": 37015.92,
+        "2017-03": 55132.1,
+        "2017-04": 50142.72,
+        "2017-05": 77513.15,
+        "2017-06": 68127.0,
+        "2017-07": 84694.56,
+        "2017-08": 91132.66,
+        "2017-09": 93677.82,
+        "2017-10": 102869.36,
+        "2017-11": 165598.83,
+        "2017-12": 117045.1
+      }
+    },
+    {
+      "question": "orders",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 839,
+      "expected": {
+        "Total": 99441.0
+      },
+      "actual": {
+        "Total": 99441.0
+      }
+    },
+    {
+      "question": "orders in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 537,
+      "expected": {
+        "Total": 45101.0
+      },
+      "actual": {
+        "Total": 45101.0
+      }
+    },
+    {
+      "question": "orders in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 647,
+      "expected": {
+        "Total": 54011.0
+      },
+      "actual": {
+        "Total": 54011.0
+      }
+    },
+    {
+      "question": "orders by state in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 27,
+      "ms": 663,
+      "expected": {
+        "AC": 27.0,
+        "AL": 204.0,
+        "AM": 73.0,
+        "AP": 39.0,
+        "BA": 1784.0,
+        "CE": 668.0,
+        "DF": 1213.0,
+        "ES": 1061.0,
+        "GO": 1056.0,
+        "MA": 356.0,
+        "MG": 6181.0,
+        "MS": 414.0,
+        "MT": 484.0,
+        "PA": 467.0,
+        "PB": 275.0,
+        "PE": 873.0,
+        "PI": 268.0,
+        "PR": 2755.0,
+        "RJ": 6571.0,
+        "RN": 247.0,
+        "RO": 112.0,
+        "RR": 26.0,
+        "RS": 2780.0,
+        "SC": 1906.0,
+        "SE": 154.0,
+        "SP": 23871.0,
+        "TO": 146.0
+      },
+      "actual": {
+        "SP": 23871.0,
+        "RJ": 6571.0,
+        "MG": 6181.0,
+        "RS": 2780.0,
+        "PR": 2755.0,
+        "SC": 1906.0,
+        "BA": 1784.0,
+        "DF": 1213.0,
+        "ES": 1061.0,
+        "GO": 1056.0,
+        "PE": 873.0,
+        "CE": 668.0,
+        "MT": 484.0,
+        "PA": 467.0,
+        "MS": 414.0,
+        "MA": 356.0,
+        "PB": 275.0,
+        "PI": 268.0,
+        "RN": 247.0,
+        "AL": 204.0,
+        "SE": 154.0,
+        "TO": 146.0,
+        "RO": 112.0,
+        "AM": 73.0,
+        "AP": 39.0,
+        "AC": 27.0,
+        "RR": 26.0
+      }
+    },
+    {
+      "question": "orders by month in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 12,
+      "ms": 632,
+      "expected": {
+        "2017-01": 800.0,
+        "2017-02": 1780.0,
+        "2017-03": 2682.0,
+        "2017-04": 2404.0,
+        "2017-05": 3700.0,
+        "2017-06": 3245.0,
+        "2017-07": 4026.0,
+        "2017-08": 4331.0,
+        "2017-09": 4285.0,
+        "2017-10": 4631.0,
+        "2017-11": 7544.0,
+        "2017-12": 5673.0
+      },
+      "actual": {
+        "2017-01": 800.0,
+        "2017-02": 1780.0,
+        "2017-03": 2682.0,
+        "2017-04": 2404.0,
+        "2017-05": 3700.0,
+        "2017-06": 3245.0,
+        "2017-07": 4026.0,
+        "2017-08": 4331.0,
+        "2017-09": 4285.0,
+        "2017-10": 4631.0,
+        "2017-11": 7544.0,
+        "2017-12": 5673.0
+      }
+    },
+    {
+      "question": "delivered orders",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 913,
+      "expected": {
+        "Total": 96478.0
+      },
+      "actual": {
+        "Total": 96478.0
+      }
+    },
+    {
+      "question": "delivered orders in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 465,
+      "expected": {
+        "Total": 43428.0
+      },
+      "actual": {
+        "Total": 43428.0
+      }
+    },
+    {
+      "question": "delivered orders in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 920,
+      "expected": {
+        "Total": 52783.0
+      },
+      "actual": {
+        "Total": 52783.0
+      }
+    },
+    {
+      "question": "delivered orders by state in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 27,
+      "ms": 544,
+      "expected": {
+        "AC": 27.0,
+        "AL": 198.0,
+        "AM": 72.0,
+        "AP": 39.0,
+        "BA": 1726.0,
+        "CE": 633.0,
+        "DF": 1193.0,
+        "ES": 1047.0,
+        "GO": 1033.0,
+        "MA": 346.0,
+        "MG": 6079.0,
+        "MS": 411.0,
+        "MT": 476.0,
+        "PA": 453.0,
+        "PB": 269.0,
+        "PE": 852.0,
+        "PI": 258.0,
+        "PR": 2711.0,
+        "RJ": 6342.0,
+        "RN": 241.0,
+        "RO": 109.0,
+        "RR": 22.0,
+        "RS": 2737.0,
+        "SC": 1884.0,
+        "SE": 146.0,
+        "SP": 23335.0,
+        "TO": 144.0
+      },
+      "actual": {
+        "SP": 23335.0,
+        "RJ": 6342.0,
+        "MG": 6079.0,
+        "RS": 2737.0,
+        "PR": 2711.0,
+        "SC": 1884.0,
+        "BA": 1726.0,
+        "DF": 1193.0,
+        "ES": 1047.0,
+        "GO": 1033.0,
+        "PE": 852.0,
+        "CE": 633.0,
+        "MT": 476.0,
+        "PA": 453.0,
+        "MS": 411.0,
+        "MA": 346.0,
+        "PB": 269.0,
+        "PI": 258.0,
+        "RN": 241.0,
+        "AL": 198.0,
+        "SE": 146.0,
+        "TO": 144.0,
+        "RO": 109.0,
+        "AM": 72.0,
+        "AP": 39.0,
+        "AC": 27.0,
+        "RR": 22.0
+      }
+    },
+    {
+      "question": "delivered orders by month in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 12,
+      "ms": 508,
+      "expected": {
+        "2017-01": 750.0,
+        "2017-02": 1653.0,
+        "2017-03": 2546.0,
+        "2017-04": 2303.0,
+        "2017-05": 3546.0,
+        "2017-06": 3135.0,
+        "2017-07": 3872.0,
+        "2017-08": 4193.0,
+        "2017-09": 4150.0,
+        "2017-10": 4478.0,
+        "2017-11": 7289.0,
+        "2017-12": 5513.0
+      },
+      "actual": {
+        "2017-01": 750.0,
+        "2017-02": 1653.0,
+        "2017-03": 2546.0,
+        "2017-04": 2303.0,
+        "2017-05": 3546.0,
+        "2017-06": 3135.0,
+        "2017-07": 3872.0,
+        "2017-08": 4193.0,
+        "2017-09": 4150.0,
+        "2017-10": 4478.0,
+        "2017-11": 7289.0,
+        "2017-12": 5513.0
+      }
+    },
+    {
+      "question": "customers",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 841,
+      "expected": {
+        "Total": 96096.0
+      },
+      "actual": {
+        "Total": 96096.0
+      }
+    },
+    {
+      "question": "customers in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 567,
+      "expected": {
+        "Total": 43713.0
+      },
+      "actual": {
+        "Total": 43713.0
+      }
+    },
+    {
+      "question": "customers in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 523,
+      "expected": {
+        "Total": 52749.0
+      },
+      "actual": {
+        "Total": 52749.0
+      }
+    },
+    {
+      "question": "customers by state in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 27,
+      "ms": 705,
+      "expected": {
+        "AC": 27.0,
+        "AL": 200.0,
+        "AM": 73.0,
+        "AP": 39.0,
+        "BA": 1741.0,
+        "CE": 661.0,
+        "DF": 1182.0,
+        "ES": 1039.0,
+        "GO": 1030.0,
+        "MA": 351.0,
+        "MG": 6042.0,
+        "MS": 407.0,
+        "MT": 470.0,
+        "PA": 459.0,
+        "PB": 267.0,
+        "PE": 862.0,
+        "PI": 262.0,
+        "PR": 2698.0,
+        "RJ": 6400.0,
+        "RN": 243.0,
+        "RO": 110.0,
+        "RR": 25.0,
+        "RS": 2715.0,
+        "SC": 1868.0,
+        "SE": 153.0,
+        "SP": 23289.0,
+        "TO": 145.0
+      },
+      "actual": {
+        "SP": 23289.0,
+        "RJ": 6400.0,
+        "MG": 6042.0,
+        "RS": 2715.0,
+        "PR": 2698.0,
+        "SC": 1868.0,
+        "BA": 1741.0,
+        "DF": 1182.0,
+        "ES": 1039.0,
+        "GO": 1030.0,
+        "PE": 862.0,
+        "CE": 661.0,
+        "MT": 470.0,
+        "PA": 459.0,
+        "MS": 407.0,
+        "MA": 351.0,
+        "PB": 267.0,
+        "PI": 262.0,
+        "RN": 243.0,
+        "AL": 200.0,
+        "SE": 153.0,
+        "TO": 145.0,
+        "RO": 110.0,
+        "AM": 73.0,
+        "AP": 39.0,
+        "AC": 27.0,
+        "RR": 25.0
+      }
+    },
+    {
+      "question": "customers by month in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 12,
+      "ms": 537,
+      "expected": {
+        "2017-01": 765.0,
+        "2017-02": 1755.0,
+        "2017-03": 2642.0,
+        "2017-04": 2372.0,
+        "2017-05": 3625.0,
+        "2017-06": 3180.0,
+        "2017-07": 3947.0,
+        "2017-08": 4246.0,
+        "2017-09": 4212.0,
+        "2017-10": 4561.0,
+        "2017-11": 7430.0,
+        "2017-12": 5603.0
+      },
+      "actual": {
+        "2017-01": 765.0,
+        "2017-02": 1755.0,
+        "2017-03": 2642.0,
+        "2017-04": 2372.0,
+        "2017-05": 3625.0,
+        "2017-06": 3180.0,
+        "2017-07": 3947.0,
+        "2017-08": 4246.0,
+        "2017-09": 4212.0,
+        "2017-10": 4561.0,
+        "2017-11": 7430.0,
+        "2017-12": 5603.0
+      }
+    },
+    {
+      "question": "payments",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 556,
+      "expected": {
+        "Total": 16008872.120000001
+      },
+      "actual": {
+        "Total": 16008872.12
+      }
+    },
+    {
+      "question": "payments in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 455,
+      "expected": {
+        "Total": 7249746.73
+      },
+      "actual": {
+        "Total": 7249746.73
+      }
+    },
+    {
+      "question": "payments in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 498,
+      "expected": {
+        "Total": 8699763.05
+      },
+      "actual": {
+        "Total": 8699763.05
+      }
+    },
+    {
+      "question": "payments by state in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 27,
+      "ms": 569,
+      "expected": {
+        "AC": 6683.1,
+        "AL": 44537.49,
+        "AM": 14935.32,
+        "AP": 8931.27,
+        "BA": 331326.1,
+        "CE": 139854.11,
+        "DF": 196851.13999999998,
+        "ES": 181783.48,
+        "GO": 184863.9,
+        "MA": 75053.61,
+        "MG": 1011722.65,
+        "MS": 75279.66,
+        "MT": 95208.89,
+        "PA": 106809.3,
+        "PB": 78124.68,
+        "PE": 169880.06,
+        "PI": 63184.61,
+        "PR": 454774.16,
+        "RJ": 1075017.63,
+        "RN": 57185.92,
+        "RO": 29382.48,
+        "RR": 7852.79,
+        "RS": 461414.54,
+        "SC": 342903.73,
+        "SE": 34066.53,
+        "SP": 3419478.51,
+        "TO": 32657.39
+      },
+      "actual": {
+        "SP": 3419478.51,
+        "RJ": 1075017.63,
+        "MG": 1011722.65,
+        "RS": 461414.54,
+        "PR": 454774.16,
+        "SC": 342903.73,
+        "BA": 331326.1,
+        "DF": 196851.14,
+        "GO": 184863.9,
+        "ES": 181783.48,
+        "PE": 169880.06,
+        "CE": 139854.11,
+        "PA": 106809.3,
+        "MT": 95208.89,
+        "PB": 78124.68,
+        "MS": 75279.66,
+        "MA": 75053.61,
+        "PI": 63184.61,
+        "RN": 57185.92,
+        "AL": 44537.49,
+        "SE": 34066.53,
+        "TO": 32657.39,
+        "RO": 29382.48,
+        "AM": 14935.32,
+        "AP": 8931.27,
+        "RR": 7852.79,
+        "AC": 6683.1
+      }
+    },
+    {
+      "question": "payments by month in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 12,
+      "ms": 491,
+      "expected": {
+        "2017-01": 138488.04,
+        "2017-02": 291908.01,
+        "2017-03": 449863.6,
+        "2017-04": 417788.03,
+        "2017-05": 592918.82,
+        "2017-06": 511276.38,
+        "2017-07": 592382.92,
+        "2017-08": 674396.32,
+        "2017-09": 727762.45,
+        "2017-10": 779677.88,
+        "2017-11": 1194882.8,
+        "2017-12": 878401.48
+      },
+      "actual": {
+        "2017-01": 138488.04,
+        "2017-02": 291908.01,
+        "2017-03": 449863.6,
+        "2017-04": 417788.03,
+        "2017-05": 592918.82,
+        "2017-06": 511276.38,
+        "2017-07": 592382.92,
+        "2017-08": 674396.32,
+        "2017-09": 727762.45,
+        "2017-10": 779677.88,
+        "2017-11": 1194882.8,
+        "2017-12": 878401.48
+      }
+    },
+    {
+      "question": "average delivery days",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 585,
+      "expected": {
+        "Total": 12.558217098051975
+      },
+      "actual": {
+        "Total": 12.56
+      }
+    },
+    {
+      "question": "average delivery days in 2017",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 382,
+      "expected": {
+        "Total": 13.025526681137858
+      },
+      "actual": {
+        "Total": 13.03
+      }
+    },
+    {
+      "question": "average delivery days in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 364,
+      "expected": {
+        "Total": 12.137693076529548
+      },
+      "actual": {
+        "Total": 12.14
+      }
+    },
+    {
+      "question": "average delivery days by state in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 27,
+      "ms": 425,
+      "expected": {
+        "AC": 20.97593235596708,
+        "AL": 23.651892419566032,
+        "AM": 27.2027355002572,
+        "AP": 25.951477623456793,
+        "BA": 19.148554588590617,
+        "CE": 22.094669215522792,
+        "DF": 12.451631294433579,
+        "ES": 16.22721846368814,
+        "GO": 15.156802698451115,
+        "MA": 21.360890635035325,
+        "MG": 11.859002247795996,
+        "MS": 16.200013629809856,
+        "MT": 17.71478235391379,
+        "PA": 25.467325980091573,
+        "PB": 18.89828621953738,
+        "PE": 17.46716738121631,
+        "PI": 19.31454174741602,
+        "PR": 11.59435398650218,
+        "RJ": 15.766088289635821,
+        "RN": 18.273422372060857,
+        "RO": 20.240318340129118,
+        "RR": 28.111739793771047,
+        "RS": 15.30123376162059,
+        "SC": 14.580807457537155,
+        "SE": 18.179834395611365,
+        "SP": 8.294276954013682,
+        "TO": 18.226812467849797
+      },
+      "actual": {
+        "RR": 28.11,
+        "AM": 27.2,
+        "AP": 25.95,
+        "PA": 25.47,
+        "AL": 23.65,
+        "CE": 22.09,
+        "MA": 21.36,
+        "AC": 20.98,
+        "RO": 20.24,
+        "PI": 19.31,
+        "BA": 19.15,
+        "PB": 18.9,
+        "RN": 18.27,
+        "TO": 18.23,
+        "SE": 18.18,
+        "MT": 17.71,
+        "PE": 17.47,
+        "ES": 16.23,
+        "MS": 16.2,
+        "RJ": 15.77,
+        "RS": 15.3,
+        "GO": 15.16,
+        "SC": 14.58,
+        "DF": 12.45,
+        "MG": 11.86,
+        "PR": 11.59,
+        "SP": 8.29
+      }
+    },
+    {
+      "question": "average delivery days by month in 2017",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 12,
+      "ms": 502,
+      "expected": {
+        "2017-01": 12.647043518518519,
+        "2017-02": 13.168825248986131,
+        "2017-03": 12.951184487831313,
+        "2017-04": 14.91791250040205,
+        "2017-05": 11.322362975369588,
+        "2017-06": 12.01157270438301,
+        "2017-07": 11.592732387200606,
+        "2017-08": 11.147124655510508,
+        "2017-09": 11.85100652889335,
+        "2017-10": 11.856699698526127,
+        "2017-11": 15.161131699241778,
+        "2017-12": 15.394918530107287
+      },
+      "actual": {
+        "2017-01": 12.65,
+        "2017-02": 13.17,
+        "2017-03": 12.95,
+        "2017-04": 14.92,
+        "2017-05": 11.32,
+        "2017-06": 12.01,
+        "2017-07": 11.59,
+        "2017-08": 11.15,
+        "2017-09": 11.85,
+        "2017-10": 11.86,
+        "2017-11": 15.16,
+        "2017-12": 15.39
+      }
+    },
+    {
+      "question": "reviews",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 641,
+      "expected": {
+        "Total": 4.0867934152875325
+      },
+      "actual": {
+        "Total": 4.09
+      }
+    },
+    {
+      "question": "reviews in 2017",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 371,
+      "expected": {
+        "Total": 4.087496831715645
+      },
+      "actual": {
+        "Total": 4.09
+      }
+    },
+    {
+      "question": "reviews in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 1,
+      "ms": 477,
+      "expected": {
+        "Total": 4.089546626891645
+      },
+      "actual": {
+        "Total": 4.09
+      }
+    },
+    {
+      "question": "reviews by state in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 27,
+      "ms": 440,
+      "expected": {
+        "AC": 4.185185185185185,
+        "AL": 3.768472906403941,
+        "AM": 4.027777777777778,
+        "AP": 4.105263157894737,
+        "BA": 3.8289846851956892,
+        "CE": 3.7326283987915407,
+        "DF": 4.098340248962655,
+        "ES": 4.005248091603053,
+        "GO": 4.011904761904762,
+        "MA": 3.76271186440678,
+        "MG": 4.120866590649943,
+        "MS": 4.033898305084746,
+        "MT": 4.1767151767151764,
+        "PA": 3.7149122807017543,
+        "PB": 4.094545454545455,
+        "PE": 4.0637311703360375,
+        "PI": 3.81203007518797,
+        "PR": 4.185266229029905,
+        "RJ": 3.827661431064572,
+        "RN": 4.133744855967078,
+        "RO": 4.098214285714286,
+        "RR": 3.4615384615384617,
+        "RS": 4.141386782231852,
+        "SC": 4.102326811210999,
+        "SE": 3.811688311688312,
+        "SP": 4.191782841258476,
+        "TO": 3.9657534246575343
+      },
+      "actual": {
+        "AC": 4.19,
+        "PR": 4.19,
+        "SP": 4.19,
+        "MT": 4.18,
+        "RS": 4.14,
+        "RN": 4.13,
+        "MG": 4.12,
+        "AP": 4.11,
+        "DF": 4.1,
+        "RO": 4.1,
+        "SC": 4.1,
+        "PB": 4.09,
+        "PE": 4.06,
+        "AM": 4.03,
+        "MS": 4.03,
+        "ES": 4.01,
+        "GO": 4.01,
+        "TO": 3.97,
+        "BA": 3.83,
+        "RJ": 3.83,
+        "PI": 3.81,
+        "SE": 3.81,
+        "AL": 3.77,
+        "MA": 3.76,
+        "CE": 3.73,
+        "PA": 3.71,
+        "RR": 3.46
+      }
+    },
+    {
+      "question": "reviews by month in 2017",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 12,
+      "ms": 527,
+      "expected": {
+        "2017-01": 4.062658227848101,
+        "2017-02": 4.015837104072398,
+        "2017-03": 4.074596016535137,
+        "2017-04": 4.046082949308755,
+        "2017-05": 4.142116748499728,
+        "2017-06": 4.147762585456806,
+        "2017-07": 4.175396825396825,
+        "2017-08": 4.237436016751977,
+        "2017-09": 4.187838155728064,
+        "2017-10": 4.124537339429566,
+        "2017-11": 3.9108288770053474,
+        "2017-12": 4.018888096935139
+      },
+      "actual": {
+        "2017-01": 4.06,
+        "2017-02": 4.02,
+        "2017-03": 4.07,
+        "2017-04": 4.05,
+        "2017-05": 4.14,
+        "2017-06": 4.15,
+        "2017-07": 4.18,
+        "2017-08": 4.24,
+        "2017-09": 4.19,
+        "2017-10": 4.12,
+        "2017-11": 3.91,
+        "2017-12": 4.02
+      }
+    },
+    {
+      "question": "top 5 category by revenue",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 5,
+      "ms": 1358,
+      "expected": {
+        "health_beauty": 1233131.72,
+        "watches_gifts": 1166176.98,
+        "bed_bath_table": 1023434.76,
+        "sports_leisure": 954852.55,
+        "computers_accessories": 888724.61
+      },
+      "actual": {
+        "health_beauty": 1233131.72,
+        "watches_gifts": 1166176.98,
+        "bed_bath_table": 1023434.76,
+        "sports_leisure": 954852.55,
+        "computers_accessories": 888724.61
+      }
+    },
+    {
+      "question": "top 3 category by freight in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 3,
+      "ms": 1172,
+      "expected": {
+        "bed_bath_table": 111294.63,
+        "health_beauty": 111085.84,
+        "housewares": 89837.54
+      },
+      "actual": {
+        "bed_bath_table": 111294.63,
+        "health_beauty": 111085.84,
+        "housewares": 89837.54
+      }
+    },
+    {
+      "question": "top 3 state by orders in 2017",
+      "status": "VERIFIED",
+      "passed": true,
+      "groups_checked": 3,
+      "ms": 452,
+      "expected": {
+        "SP": 17760.0,
+        "RJ": 6225.0,
+        "MG": 5414.0
+      },
+      "actual": {
+        "SP": 17760.0,
+        "RJ": 6225.0,
+        "MG": 5414.0
+      }
+    },
+    {
+      "question": "top 5 state by customers in 2018",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 5,
+      "ms": 593,
+      "expected": {
+        "SP": 23289.0,
+        "RJ": 6400.0,
+        "MG": 6042.0,
+        "RS": 2715.0,
+        "PR": 2698.0
+      },
+      "actual": {
+        "SP": 23289.0,
+        "RJ": 6400.0,
+        "MG": 6042.0,
+        "RS": 2715.0,
+        "PR": 2698.0
+      }
+    },
+    {
+      "question": "top 5 month by revenue",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 5,
+      "ms": 1540,
+      "expected": {
+        "2017-11": 987765.37,
+        "2018-05": 977544.6900000001,
+        "2018-04": 973534.09,
+        "2018-03": 953356.25,
+        "2018-01": 924645.0
+      },
+      "actual": {
+        "2017-11": 987765.37,
+        "2018-05": 977544.69,
+        "2018-04": 973534.09,
+        "2018-03": 953356.25,
+        "2018-01": 924645.0
+      }
+    },
+    {
+      "question": "top 3 status by orders",
+      "status": "VERIFIED_WITH_CAVEATS",
+      "passed": true,
+      "groups_checked": 3,
+      "ms": 1027,
+      "expected": {
+        "delivered": 96478.0,
+        "shipped": 1107.0,
+        "canceled": 625.0
+      },
+      "actual": {
+        "delivered": 96478.0,
+        "shipped": 1107.0,
+        "canceled": 625.0
+      }
+    },
+    {
+      "question": "profit",
+      "status": "REFUSED",
+      "passed": true,
+      "groups_checked": 0,
+      "ms": 3,
+      "expected": {},
+      "actual": {}
+    },
+    {
+      "question": "revenue and payments",
+      "status": "CLARIFICATION_NEEDED",
+      "passed": true,
+      "groups_checked": 0,
+      "ms": 3,
+      "expected": {},
+      "actual": {}
+    },
+    {
+      "question": "orders in 2025",
+      "status": "CLARIFICATION_NEEDED",
+      "passed": true,
+      "groups_checked": 0,
+      "ms": 2,
+      "expected": {},
+      "actual": {}
+    },
+    {
+      "question": "orders by category",
+      "status": "CLARIFICATION_NEEDED",
+      "passed": true,
+      "groups_checked": 0,
+      "ms": 2,
+      "expected": {},
+      "actual": {}
+    }
+  ],
+  "median_ms": 577.0,
+  "p95_ms": 1983.5999999999985,
+  "scope": "Olist raw CSV comparison, local compiler only; development regression, not held-out V3 evaluation."
+}
